@@ -1,0 +1,52 @@
+name: Data Correction / Source Submission
+description: Submit a verified turnstile log, official socio count, or primary source for the next edition of The Global 256.
+title: "[Data] Club name — short summary"
+labels: ["data-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep **The Global 256** accurate. Only primary, verifiable sources are used (official league audits, club AGMs, national polls, stadium-capacity announcements, or documented away-fan restrictions).
+  - type: input
+    id: club
+    attributes:
+      label: Club name & country
+      placeholder: e.g. Al Ahly SC (Egypt)
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: What needs updating?
+      options:
+        - Audited league attendance (home average)
+        - Paid membership / socio count
+        - Stadium capacity or renovation cap
+        - State away-fan ban / boycott / quota note
+        - Founding year / merger lineage
+        - Domestic share poll
+        - Civic integrity evidence (rescue or incident)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: season
+    attributes:
+      label: Season / date of the figure
+      placeholder: e.g. 2025/26 league season (league matches only)
+    validations:
+      required: true
+  - type: textarea
+    id: value_and_details
+    attributes:
+      label: Proposed value & context
+      placeholder: Share the exact number and clarify whether cup matches are excluded.
+    validations:
+      required: true
+  - type: textarea
+    id: source_urls
+    attributes:
+      label: Primary source URL(s)
+      placeholder: Link to official league site, club AGM report, Transfermarkt/FotMob audit, or reputable local journalism.
+    validations:
+      required: true

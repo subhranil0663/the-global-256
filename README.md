@@ -1,8 +1,11 @@
 # The Global 256
 
-An interactive ranking of the world's greatest football fanbases — scored across 358 audited clubs using matchday voice, unconditional loyalty, hard physical turnout, per-capita civic gravity, and authentic diaspora reach rather than social-media polls.
+[![The Global 256 — World Football Fanbase Index](assets/og_preview.jpg)](https://subhranil0663.github.io/the-global-256/)
 
-**Live site:** https://subhranil0663.github.io/the-global-256/
+An interactive ranking of the world's greatest football fanbases — scored across **358 audited clubs** using matchday voice, unconditional loyalty, hard physical turnout, per-capita civic gravity, and authentic diaspora reach rather than social-media polls.
+
+**Live site:** https://subhranil0663.github.io/the-global-256/  
+**Spot a missing turnstile or socio audit?** [Submit a verified source](https://github.com/subhranil0663/the-global-256/issues/new?template=data-correction.yml) for the next edition.
 
 ## What is inside
 
@@ -13,7 +16,7 @@ An interactive ranking of the world's greatest football fanbases — scored acro
 - **18-nation radial dial & broadsheet table** covering all 358 evaluated clubs (ranks `#1–#256` plus the bubble field) with CSV export, keyboard navigation (`↑`/`↓`, `Enter`, `R`), and persisted display/accessibility settings.
 - **Methodology, Known Structural Limitations, and a collapsible Calibration Changelog** documenting how the formula was refined across five snapshots (`v3.0` → `v3.4`).
 
-## Scoring summary (v3.4)
+## Scoring summary
 
 | Pillar | Weight |
 | --- | --- |
@@ -28,6 +31,7 @@ All five pillars are z-score standardized (`mean = 70`, `SD = 12`) before weight
 ## Files
 
 - `index.html` — self-contained interactive dashboard (all data embedded)
-- `assets/` — local photography and transparent parallax layers (`.jpg` / `.webp`)
+- `assets/` — local photography, transparent parallax layers (`.jpg` / `.webp`), and `og_preview.jpg` social card
 - `DESIGN.md` — design system tokens, typography, and layout specification
+- `.github/ISSUE_TEMPLATE/data-correction.yml` — structured form for submitting verified club data updates
 - `.nojekyll` — disables Jekyll processing on GitHub Pages
